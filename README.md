@@ -1,18 +1,7 @@
 
 # 💳 Credit Risk Prediction System
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3.x-blue?logo=python" />
-  <img src="https://img.shields.io/badge/Machine-Learning-orange?logo=scikitlearn" />
-  <img src="https://img.shields.io/badge/Model-Extra%20Trees-green" />
-  <img src="https://img.shields.io/badge/Framework-Streamlit-red?logo=streamlit" />
-</p>
 
-<p align="center">
-  A Machine Learning-based application for predicting credit risk using applicant financial information.
-</p>
-
----
 
 ## 📌 Project Overview
 
